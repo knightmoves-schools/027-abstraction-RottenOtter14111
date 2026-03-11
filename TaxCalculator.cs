@@ -5,7 +5,7 @@ public class TaxCalculator
     public string State = "TX";
     public bool Exempt = false;
     
-    private int Calculate(){
+    public int Calculate(){
         if(Exempt){
             return CalculateExempt(1.37);
         }else{
@@ -13,12 +13,12 @@ public class TaxCalculator
         }
     }
 
-    public int CalculateNonExempt(double v)
+    private int CalculateNonExempt(double v)
     {
         return 0;
     }
 
-    public int CalculateExempt(double v)
+    private int CalculateExempt(double v)
     {
         return 0;
     }
