@@ -1,11 +1,11 @@
 ﻿namespace knightmoves;
 public class TaxCalculator
 {
-    public int Rate = 15;
+    private int Rate = 15;
     public string State = "TX";
     public bool Exempt = false;
     
-    public int Calculate(){
+    private int Calculate(){
         if(Exempt){
             return CalculateExempt(1.37);
         }else{
